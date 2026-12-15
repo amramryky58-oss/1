@@ -1,0 +1,6 @@
+telethon
+pillow
+requests
+pytz
+flask
+qrcode
